@@ -1,0 +1,501 @@
+Road_Condition,Weather,Time_of_Day,Surrounding_Area,Traffic_Density,Special_Event,speed_limit
+Excellent,Clear,Evening Rush,Highway,High,Construction Work,50
+Excellent,Foggy,Night,Hospital Zone,Low,Parade,30
+Good,Rainy,Night,Residential,Low,None,50
+Good,Clear,Daytime,Hospital Zone,High,Sports Event,20
+Excellent,Windy,Evening Rush,Industrial Area,Low,Construction Work,45
+Fair,Snowy,Night,School Zone,Low,Parade,30
+Poor,Rainy,Evening Rush,Hospital Zone,Medium,Parade,25
+Excellent,Windy,Evening Rush,Highway,Very High,Construction Work,35
+Excellent,Rainy,Daytime,Highway,Very High,None,55
+Poor,Snowy,Morning Rush,Market Area,Very High,Construction Work,20
+Poor,Rainy,Daytime,Hospital Zone,Very High,Sports Event,20
+Good,Clear,Daytime,Highway,Medium,Sports Event,70
+Very Poor,Windy,Evening Rush,Highway,High,None,25
+Excellent,Clear,Daytime,Market Area,High,Concert,30
+Good,Foggy,Daytime,Industrial Area,Medium,Sports Event,55
+Good,Clear,Morning Rush,Hospital Zone,Low,Concert,30
+Fair,Clear,Morning Rush,School Zone,Very High,Parade,20
+Very Poor,Clear,Night,Highway,Medium,Concert,50
+Excellent,Rainy,Morning Rush,Industrial Area,Medium,Construction Work,45
+Poor,Windy,Night,Highway,Very High,Construction Work,25
+Poor,Clear,Night,Industrial Area,Medium,Construction Work,50
+Fair,Foggy,Morning Rush,Highway,High,Construction Work,35
+Poor,Rainy,Evening Rush,Highway,Low,Concert,25
+Very Poor,Clear,Evening Rush,Market Area,Very High,Sports Event,30
+Good,Foggy,Evening Rush,Highway,Low,Concert,45
+Fair,Clear,Evening Rush,Residential,High,Concert,30
+Very Poor,Clear,Night,Hospital Zone,Very High,None,30
+Fair,Foggy,Night,School Zone,High,Parade,20
+Good,Foggy,Evening Rush,Industrial Area,Very High,Construction Work,35
+Poor,Clear,Evening Rush,Residential,High,Construction Work,30
+Good,Snowy,Morning Rush,Highway,Medium,None,55
+Poor,Windy,Daytime,Residential,Low,Construction Work,35
+Fair,Foggy,Evening Rush,Industrial Area,High,Parade,35
+Good,Rainy,Daytime,Industrial Area,High,Construction Work,45
+Very Poor,Windy,Daytime,Hospital Zone,Medium,Construction Work,30
+Excellent,Rainy,Night,Residential,High,Parade,30
+Fair,Rainy,Evening Rush,Industrial Area,High,Concert,35
+Excellent,Rainy,Daytime,Highway,Very High,Concert,45
+Fair,Foggy,Daytime,Hospital Zone,Low,Sports Event,30
+Poor,Clear,Night,School Zone,Very High,Parade,20
+Excellent,Clear,Daytime,Hospital Zone,Medium,Concert,30
+Poor,Windy,Night,Residential,Low,Sports Event,35
+Excellent,Clear,Daytime,Residential,Very High,Parade,30
+Very Poor,Snowy,Morning Rush,Residential,High,Concert,20
+Fair,Windy,Night,Hospital Zone,Very High,Concert,20
+Poor,Foggy,Daytime,Market Area,Low,Construction Work,35
+Fair,Clear,Daytime,Hospital Zone,Medium,Parade,30
+Very Poor,Rainy,Morning Rush,Residential,Very High,Concert,20
+Poor,Rainy,Morning Rush,Highway,Low,None,35
+Very Poor,Snowy,Morning Rush,Industrial Area,Medium,None,35
+Very Poor,Snowy,Daytime,Market Area,Very High,Concert,25
+Fair,Snowy,Evening Rush,Industrial Area,Low,Sports Event,45
+Fair,Clear,Night,Residential,Very High,Concert,30
+Poor,Rainy,Daytime,Industrial Area,High,Parade,25
+Poor,Snowy,Morning Rush,School Zone,Very High,None,25
+Excellent,Rainy,Evening Rush,School Zone,Low,None,40
+Good,Windy,Night,Residential,Low,Construction Work,40
+Very Poor,Clear,Night,School Zone,Medium,Construction Work,30
+Fair,Foggy,Night,Highway,High,Sports Event,45
+Good,Snowy,Morning Rush,School Zone,Low,Sports Event,30
+Excellent,Snowy,Morning Rush,Market Area,Low,Construction Work,40
+Fair,Clear,Morning Rush,School Zone,Very High,None,30
+Excellent,Clear,Night,Industrial Area,High,Concert,60
+Excellent,Windy,Night,Highway,Very High,Construction Work,45
+Very Poor,Windy,Daytime,Market Area,Low,Sports Event,35
+Excellent,Foggy,Evening Rush,Highway,Low,Sports Event,45
+Poor,Rainy,Evening Rush,School Zone,Medium,Concert,25
+Poor,Rainy,Daytime,School Zone,High,Concert,20
+Poor,Rainy,Daytime,Highway,Medium,Construction Work,35
+Poor,Foggy,Evening Rush,Market Area,High,None,25
+Fair,Windy,Night,School Zone,Medium,Parade,30
+Poor,Windy,Evening Rush,Hospital Zone,Medium,Concert,25
+Very Poor,Foggy,Night,Residential,Very High,Parade,25
+Fair,Snowy,Night,Residential,Medium,Concert,40
+Good,Foggy,Evening Rush,Residential,Very High,Concert,30
+Excellent,Foggy,Evening Rush,Industrial Area,Low,Construction Work,45
+Fair,Rainy,Daytime,School Zone,Medium,Parade,30
+Excellent,Foggy,Daytime,Industrial Area,High,Concert,45
+Poor,Foggy,Morning Rush,Market Area,Low,Concert,25
+Good,Snowy,Daytime,Hospital Zone,Very High,Concert,20
+Very Poor,Windy,Night,School Zone,Medium,Sports Event,30
+Poor,Clear,Evening Rush,Market Area,Medium,Parade,40
+Very Poor,Snowy,Night,School Zone,High,Sports Event,20
+Poor,Rainy,Morning Rush,Market Area,High,Sports Event,20
+Fair,Clear,Daytime,Market Area,Medium,Sports Event,40
+Excellent,Windy,Daytime,Industrial Area,Low,Construction Work,55
+Very Poor,Clear,Night,Industrial Area,Medium,Sports Event,50
+Very Poor,Snowy,Daytime,Residential,Medium,Concert,35
+Poor,Snowy,Evening Rush,Residential,Medium,Parade,25
+Excellent,Rainy,Evening Rush,School Zone,Low,Construction Work,30
+Very Poor,Clear,Daytime,Market Area,Low,Parade,40
+Poor,Windy,Night,School Zone,High,Sports Event,20
+Good,Rainy,Morning Rush,Market Area,Medium,Sports Event,40
+Very Poor,Foggy,Morning Rush,School Zone,Low,None,35
+Good,Snowy,Night,Highway,Very High,Parade,45
+Very Poor,Snowy,Evening Rush,Residential,High,Sports Event,20
+Good,Clear,Morning Rush,Highway,Low,Sports Event,60
+Excellent,Clear,Morning Rush,Hospital Zone,High,None,30
+Excellent,Clear,Morning Rush,Highway,Medium,Parade,60
+Good,Windy,Night,School Zone,High,None,30
+Very Poor,Clear,Night,Highway,Very High,Parade,40
+Poor,Snowy,Morning Rush,Highway,Medium,Sports Event,25
+Fair,Clear,Daytime,Residential,High,None,40
+Very Poor,Rainy,Evening Rush,Market Area,Very High,Sports Event,20
+Fair,Snowy,Daytime,Highway,Medium,Construction Work,55
+Poor,Snowy,Night,Market Area,High,Parade,25
+Poor,Rainy,Night,Residential,Very High,Concert,25
+Poor,Foggy,Evening Rush,Market Area,Low,Sports Event,25
+Excellent,Windy,Daytime,Industrial Area,Low,Concert,55
+Poor,Rainy,Morning Rush,Highway,Medium,Sports Event,25
+Excellent,Foggy,Evening Rush,School Zone,Very High,None,30
+Fair,Snowy,Daytime,Industrial Area,Very High,Construction Work,45
+Good,Clear,Evening Rush,Residential,Low,None,50
+Good,Foggy,Evening Rush,Market Area,Very High,Construction Work,30
+Good,Windy,Daytime,Industrial Area,Low,Construction Work,55
+Fair,Clear,Daytime,Residential,Medium,Sports Event,40
+Good,Clear,Night,Market Area,Medium,Concert,40
+Poor,Clear,Evening Rush,Industrial Area,Low,Parade,40
+Very Poor,Clear,Night,Hospital Zone,Low,Sports Event,30
+Fair,Clear,Night,Industrial Area,High,None,70
+Good,Foggy,Evening Rush,Hospital Zone,Low,Concert,30
+Very Poor,Clear,Morning Rush,Hospital Zone,Medium,Concert,30
+Poor,Windy,Evening Rush,Hospital Zone,Very High,Sports Event,20
+Good,Clear,Morning Rush,Market Area,Medium,Parade,40
+Poor,Rainy,Morning Rush,Residential,High,Sports Event,20
+Fair,Rainy,Evening Rush,School Zone,Very High,None,30
+Very Poor,Foggy,Night,Highway,Very High,None,35
+Poor,Windy,Morning Rush,Hospital Zone,High,Sports Event,20
+Good,Rainy,Morning Rush,Residential,Medium,Construction Work,40
+Good,Windy,Daytime,Industrial Area,Low,Parade,55
+Poor,Rainy,Daytime,Highway,Medium,Concert,35
+Good,Windy,Night,Hospital Zone,Medium,Sports Event,30
+Fair,Windy,Daytime,School Zone,Medium,Concert,30
+Fair,Snowy,Daytime,Industrial Area,Very High,Concert,45
+Very Poor,Foggy,Daytime,Hospital Zone,Medium,None,40
+Poor,Foggy,Evening Rush,Highway,High,Parade,20
+Poor,Rainy,Morning Rush,Residential,Low,Concert,25
+Excellent,Snowy,Morning Rush,Residential,Medium,Sports Event,40
+Fair,Foggy,Morning Rush,Residential,Medium,Parade,40
+Excellent,Windy,Night,Highway,High,Parade,45
+Good,Foggy,Daytime,Hospital Zone,High,Sports Event,20
+Poor,Windy,Daytime,Industrial Area,Medium,Sports Event,35
+Very Poor,Foggy,Evening Rush,Residential,Very High,Sports Event,20
+Fair,Snowy,Morning Rush,Residential,High,Construction Work,30
+Poor,Clear,Morning Rush,Industrial Area,Very High,Concert,30
+Very Poor,Foggy,Morning Rush,Hospital Zone,Medium,Sports Event,25
+Poor,Clear,Morning Rush,School Zone,High,Parade,20
+Poor,Clear,Morning Rush,Market Area,High,Construction Work,30
+Fair,Foggy,Morning Rush,Market Area,Low,Concert,40
+Excellent,Windy,Daytime,Hospital Zone,High,Construction Work,20
+Good,Rainy,Evening Rush,Highway,High,None,45
+Poor,Foggy,Evening Rush,Highway,Low,Parade,25
+Very Poor,Rainy,Daytime,Market Area,Low,Sports Event,35
+Excellent,Rainy,Night,School Zone,High,None,30
+Excellent,Windy,Evening Rush,School Zone,Low,Concert,30
+Excellent,Foggy,Night,Hospital Zone,Very High,Concert,20
+Excellent,Clear,Daytime,Residential,Very High,None,40
+Good,Windy,Morning Rush,Market Area,Very High,Sports Event,30
+Fair,Clear,Evening Rush,Residential,Low,None,50
+Fair,Rainy,Night,Hospital Zone,High,Construction Work,20
+Excellent,Rainy,Night,Residential,Medium,Sports Event,40
+Excellent,Snowy,Daytime,Market Area,High,None,40
+Very Poor,Snowy,Morning Rush,School Zone,Low,Sports Event,25
+Good,Windy,Daytime,Industrial Area,High,Sports Event,45
+Very Poor,Windy,Daytime,Market Area,Very High,None,35
+Good,Rainy,Evening Rush,Hospital Zone,Medium,Concert,30
+Poor,Rainy,Daytime,Industrial Area,Very High,Concert,25
+Fair,Foggy,Night,Market Area,Low,Concert,40
+Good,Clear,Morning Rush,Industrial Area,Low,Construction Work,60
+Poor,Windy,Evening Rush,Hospital Zone,Low,Parade,25
+Excellent,Foggy,Night,Industrial Area,High,None,55
+Very Poor,Windy,Night,Market Area,Low,Sports Event,35
+Fair,Rainy,Evening Rush,Market Area,Very High,None,40
+Very Poor,Rainy,Morning Rush,Industrial Area,Medium,Concert,25
+Poor,Windy,Daytime,Market Area,High,Parade,25
+Fair,Snowy,Morning Rush,Hospital Zone,High,None,30
+Poor,Rainy,Evening Rush,Highway,High,Construction Work,20
+Very Poor,Foggy,Evening Rush,School Zone,Very High,Concert,20
+Poor,Foggy,Night,Residential,Low,Sports Event,35
+Very Poor,Foggy,Daytime,School Zone,Low,Construction Work,30
+Excellent,Windy,Morning Rush,Market Area,Very High,Sports Event,30
+Excellent,Clear,Morning Rush,Industrial Area,Low,None,70
+Fair,Rainy,Daytime,Industrial Area,Low,None,65
+Excellent,Foggy,Morning Rush,Industrial Area,Very High,None,45
+Excellent,Snowy,Evening Rush,Hospital Zone,Medium,None,40
+Fair,Windy,Morning Rush,Market Area,Low,Parade,40
+Poor,Snowy,Daytime,Residential,Medium,Parade,35
+Poor,Clear,Daytime,Residential,Low,None,50
+Fair,Foggy,Evening Rush,Highway,Low,None,55
+Very Poor,Windy,Night,Market Area,High,Parade,25
+Fair,Snowy,Night,Industrial Area,Low,None,65
+Good,Rainy,Daytime,School Zone,Low,Sports Event,30
+Very Poor,Rainy,Evening Rush,School Zone,High,Sports Event,20
+Excellent,Foggy,Morning Rush,Market Area,High,None,40
+Fair,Rainy,Evening Rush,School Zone,High,Parade,20
+Very Poor,Clear,Morning Rush,Residential,Medium,None,50
+Good,Windy,Morning Rush,Highway,Medium,Sports Event,45
+Excellent,Windy,Morning Rush,Industrial Area,High,Concert,35
+Very Poor,Windy,Morning Rush,School Zone,High,Sports Event,20
+Fair,Clear,Night,Residential,High,Concert,30
+Good,Foggy,Morning Rush,Residential,Low,Sports Event,40
+Excellent,Foggy,Evening Rush,School Zone,Medium,Concert,30
+Very Poor,Foggy,Night,Market Area,High,Concert,25
+Excellent,Foggy,Morning Rush,Industrial Area,Very High,None,45
+Fair,Windy,Evening Rush,Market Area,Very High,Sports Event,30
+Fair,Foggy,Daytime,Market Area,Medium,Sports Event,40
+Poor,Rainy,Daytime,Residential,Medium,Concert,35
+Fair,Windy,Evening Rush,Residential,Medium,Parade,40
+Fair,Clear,Evening Rush,Industrial Area,High,Construction Work,50
+Poor,Windy,Morning Rush,Industrial Area,Medium,Construction Work,25
+Very Poor,Snowy,Evening Rush,Residential,High,Concert,20
+Poor,Foggy,Morning Rush,Industrial Area,Very High,Construction Work,20
+Fair,Rainy,Morning Rush,Highway,Very High,Construction Work,35
+Fair,Windy,Morning Rush,Industrial Area,Medium,Sports Event,45
+Good,Foggy,Morning Rush,Market Area,High,Parade,30
+Very Poor,Rainy,Daytime,School Zone,Low,Concert,30
+Poor,Clear,Daytime,Industrial Area,High,Concert,40
+Poor,Snowy,Morning Rush,Market Area,High,Concert,20
+Fair,Snowy,Evening Rush,Residential,Very High,Concert,30
+Poor,Foggy,Night,Industrial Area,Medium,Parade,35
+Good,Rainy,Morning Rush,Industrial Area,High,Construction Work,35
+Poor,Windy,Night,Industrial Area,Medium,Parade,35
+Good,Rainy,Night,School Zone,Medium,None,40
+Excellent,Windy,Night,Industrial Area,High,Sports Event,45
+Fair,Clear,Daytime,Market Area,High,Sports Event,30
+Very Poor,Foggy,Daytime,Residential,Low,Parade,35
+Fair,Rainy,Night,Market Area,Low,Parade,40
+Excellent,Windy,Daytime,Highway,Medium,Construction Work,55
+Poor,Snowy,Morning Rush,School Zone,High,Sports Event,20
+Good,Windy,Evening Rush,Residential,Low,Construction Work,40
+Very Poor,Windy,Night,Highway,Medium,Concert,35
+Poor,Windy,Daytime,Industrial Area,Very High,Parade,25
+Poor,Clear,Night,Residential,Low,Sports Event,40
+Poor,Foggy,Night,School Zone,High,Concert,20
+Excellent,Clear,Morning Rush,Highway,Low,Parade,60
+Very Poor,Windy,Morning Rush,Market Area,Low,Construction Work,25
+Excellent,Windy,Evening Rush,Residential,High,Parade,30
+Excellent,Foggy,Evening Rush,Hospital Zone,Low,Construction Work,30
+Very Poor,Windy,Daytime,Market Area,Very High,Parade,25
+Fair,Clear,Daytime,Hospital Zone,High,Construction Work,20
+Poor,Snowy,Daytime,Residential,Medium,Parade,35
+Very Poor,Clear,Morning Rush,Hospital Zone,Very High,Construction Work,20
+Excellent,Rainy,Morning Rush,Highway,Low,Construction Work,45
+Good,Windy,Morning Rush,Hospital Zone,Very High,Parade,20
+Good,Foggy,Night,Industrial Area,Very High,Concert,45
+Poor,Clear,Night,Market Area,Very High,None,40
+Very Poor,Clear,Night,Industrial Area,Medium,Parade,50
+Very Poor,Snowy,Evening Rush,Industrial Area,High,Parade,20
+Excellent,Snowy,Evening Rush,Highway,High,Concert,35
+Good,Rainy,Evening Rush,Industrial Area,Very High,None,45
+Good,Snowy,Daytime,Highway,Low,Concert,55
+Poor,Foggy,Evening Rush,School Zone,Very High,Construction Work,20
+Excellent,Snowy,Daytime,Residential,High,Sports Event,30
+Poor,Clear,Morning Rush,Industrial Area,Low,Concert,40
+Poor,Rainy,Evening Rush,Residential,Very High,None,25
+Very Poor,Windy,Evening Rush,Highway,Medium,Construction Work,25
+Good,Rainy,Evening Rush,Market Area,Very High,Concert,30
+Very Poor,Windy,Night,Highway,High,Construction Work,25
+Very Poor,Windy,Night,School Zone,High,Parade,20
+Fair,Rainy,Night,Residential,High,Concert,30
+Very Poor,Foggy,Morning Rush,Highway,High,Concert,20
+Excellent,Windy,Night,School Zone,Very High,Parade,20
+Very Poor,Foggy,Morning Rush,Hospital Zone,Very High,None,25
+Very Poor,Windy,Morning Rush,Residential,Medium,Concert,25
+Very Poor,Windy,Evening Rush,Residential,Low,None,35
+Good,Windy,Morning Rush,School Zone,Medium,Sports Event,30
+Fair,Clear,Morning Rush,Hospital Zone,Low,Concert,30
+Excellent,Foggy,Daytime,School Zone,High,None,30
+Fair,Rainy,Night,Residential,Very High,Sports Event,30
+Fair,Windy,Daytime,School Zone,High,Parade,20
+Very Poor,Foggy,Night,Market Area,Low,Construction Work,35
+Good,Foggy,Morning Rush,Hospital Zone,Medium,Sports Event,30
+Poor,Snowy,Night,School Zone,High,Sports Event,20
+Excellent,Rainy,Evening Rush,Hospital Zone,High,Parade,20
+Excellent,Foggy,Morning Rush,Hospital Zone,Very High,Parade,20
+Fair,Rainy,Morning Rush,Residential,Low,Construction Work,40
+Excellent,Clear,Night,Market Area,Very High,Construction Work,30
+Poor,Windy,Evening Rush,Highway,Very High,Concert,20
+Excellent,Foggy,Evening Rush,Hospital Zone,Very High,Concert,20
+Excellent,Foggy,Evening Rush,School Zone,Medium,Concert,30
+Excellent,Clear,Morning Rush,Highway,Low,Parade,60
+Very Poor,Snowy,Evening Rush,Hospital Zone,High,Parade,20
+Excellent,Snowy,Daytime,Highway,Medium,Parade,55
+Excellent,Foggy,Evening Rush,Highway,Medium,Sports Event,45
+Very Poor,Snowy,Daytime,Hospital Zone,Low,Sports Event,30
+Good,Windy,Evening Rush,Market Area,Very High,Parade,30
+Excellent,Windy,Night,Market Area,Medium,Concert,40
+Fair,Clear,Night,Industrial Area,High,Parade,60
+Poor,Clear,Daytime,Industrial Area,Medium,Parade,50
+Poor,Clear,Evening Rush,Market Area,High,Concert,30
+Excellent,Clear,Evening Rush,Hospital Zone,Medium,None,40
+Fair,Foggy,Daytime,Market Area,Very High,Sports Event,30
+Excellent,Snowy,Morning Rush,Market Area,Low,Sports Event,40
+Fair,Snowy,Daytime,Hospital Zone,High,Sports Event,20
+Very Poor,Rainy,Morning Rush,School Zone,Medium,Sports Event,25
+Good,Rainy,Evening Rush,Industrial Area,Medium,Parade,45
+Fair,Rainy,Morning Rush,Residential,High,Construction Work,30
+Excellent,Windy,Night,Market Area,Low,Sports Event,40
+Poor,Snowy,Morning Rush,Industrial Area,Low,Construction Work,25
+Excellent,Clear,Daytime,Hospital Zone,Low,Construction Work,30
+Very Poor,Foggy,Night,School Zone,Very High,Sports Event,20
+Poor,Rainy,Night,Hospital Zone,Medium,Construction Work,30
+Very Poor,Foggy,Night,Hospital Zone,Very High,None,30
+Excellent,Rainy,Evening Rush,School Zone,High,None,30
+Good,Windy,Night,Market Area,Very High,Construction Work,30
+Good,Foggy,Daytime,Hospital Zone,Low,None,40
+Excellent,Foggy,Daytime,Industrial Area,High,Concert,45
+Good,Rainy,Morning Rush,Industrial Area,Very High,Sports Event,35
+Fair,Rainy,Evening Rush,School Zone,Very High,None,30
+Excellent,Clear,Daytime,School Zone,High,None,30
+Fair,Snowy,Daytime,Highway,High,Concert,45
+Good,Snowy,Night,Industrial Area,Very High,Construction Work,45
+Poor,Rainy,Morning Rush,Highway,Low,Construction Work,25
+Excellent,Snowy,Night,Residential,Medium,Concert,40
+Fair,Clear,Night,School Zone,Medium,Concert,30
+Poor,Windy,Evening Rush,Market Area,Very High,Construction Work,20
+Very Poor,Clear,Evening Rush,Market Area,Very High,Sports Event,30
+Fair,Clear,Night,Highway,Very High,None,70
+Good,Windy,Daytime,Industrial Area,Medium,Parade,55
+Very Poor,Foggy,Morning Rush,Hospital Zone,Very High,Construction Work,20
+Excellent,Clear,Daytime,Residential,Low,Construction Work,40
+Very Poor,Clear,Daytime,Market Area,Very High,Concert,30
+Excellent,Clear,Daytime,Industrial Area,Low,Parade,70
+Poor,Clear,Daytime,Hospital Zone,Low,Construction Work,30
+Excellent,Clear,Morning Rush,Residential,Low,Parade,40
+Very Poor,Clear,Evening Rush,Industrial Area,Low,Parade,40
+Fair,Rainy,Daytime,Hospital Zone,High,Sports Event,20
+Very Poor,Windy,Evening Rush,Industrial Area,Very High,None,25
+Very Poor,Rainy,Morning Rush,Residential,Very High,Construction Work,20
+Fair,Clear,Night,Industrial Area,Low,Concert,70
+Fair,Rainy,Night,Hospital Zone,High,Parade,20
+Good,Snowy,Evening Rush,Highway,High,Construction Work,35
+Poor,Clear,Daytime,Residential,High,Concert,30
+Excellent,Windy,Daytime,Industrial Area,Low,Parade,55
+Good,Snowy,Night,Hospital Zone,High,Sports Event,20
+Fair,Windy,Night,School Zone,High,Parade,20
+Good,Rainy,Evening Rush,Hospital Zone,High,Construction Work,20
+Very Poor,Snowy,Night,School Zone,High,None,30
+Excellent,Snowy,Morning Rush,Industrial Area,Low,None,55
+Poor,Rainy,Night,Market Area,Very High,None,35
+Excellent,Clear,Night,Industrial Area,Low,Construction Work,70
+Good,Snowy,Morning Rush,Highway,High,Parade,35
+Excellent,Windy,Daytime,School Zone,High,None,30
+Excellent,Clear,Daytime,Hospital Zone,Medium,Construction Work,30
+Fair,Windy,Night,School Zone,Medium,Sports Event,30
+Poor,Clear,Morning Rush,Highway,Very High,Parade,30
+Very Poor,Rainy,Morning Rush,Market Area,Low,Sports Event,25
+Fair,Foggy,Night,Industrial Area,High,Parade,45
+Very Poor,Snowy,Morning Rush,Residential,Low,Construction Work,25
+Excellent,Snowy,Morning Rush,Industrial Area,Very High,Sports Event,35
+Excellent,Windy,Evening Rush,Highway,Very High,Parade,35
+Fair,Clear,Daytime,Market Area,Very High,Parade,30
+Poor,Foggy,Night,Hospital Zone,High,Concert,20
+Poor,Clear,Daytime,Residential,Very High,Parade,30
+Very Poor,Snowy,Night,Highway,High,Parade,25
+Fair,Snowy,Night,Residential,Low,None,50
+Good,Windy,Night,School Zone,High,None,30
+Very Poor,Clear,Morning Rush,Highway,Very High,Parade,30
+Excellent,Foggy,Daytime,Industrial Area,Low,Parade,55
+Fair,Clear,Evening Rush,School Zone,Very High,Parade,20
+Poor,Foggy,Evening Rush,School Zone,Very High,Construction Work,20
+Fair,Foggy,Morning Rush,Hospital Zone,Low,Parade,30
+Very Poor,Clear,Night,Residential,Very High,Concert,30
+Good,Snowy,Morning Rush,Market Area,Very High,Sports Event,30
+Fair,Clear,Morning Rush,School Zone,Low,Parade,30
+Fair,Windy,Night,Market Area,Medium,Concert,40
+Very Poor,Clear,Morning Rush,Market Area,High,Construction Work,30
+Good,Foggy,Morning Rush,Hospital Zone,Low,Parade,30
+Excellent,Windy,Evening Rush,Hospital Zone,Low,Construction Work,30
+Excellent,Rainy,Morning Rush,Industrial Area,Low,None,55
+Poor,Foggy,Daytime,Hospital Zone,Low,Concert,30
+Good,Rainy,Daytime,Industrial Area,Very High,None,55
+Fair,Windy,Daytime,Highway,Medium,None,65
+Good,Clear,Morning Rush,Highway,Medium,Sports Event,60
+Good,Rainy,Morning Rush,Residential,Medium,Parade,40
+Poor,Snowy,Morning Rush,School Zone,High,Construction Work,20
+Poor,Rainy,Evening Rush,Industrial Area,Low,Construction Work,25
+Very Poor,Rainy,Evening Rush,Highway,Medium,Concert,25
+Poor,Rainy,Evening Rush,Highway,High,Sports Event,20
+Excellent,Clear,Night,Industrial Area,Low,Construction Work,70
+Poor,Clear,Daytime,Industrial Area,Medium,Construction Work,50
+Very Poor,Snowy,Daytime,Hospital Zone,Low,Parade,30
+Excellent,Rainy,Night,Market Area,Very High,Parade,30
+Poor,Foggy,Daytime,Market Area,Very High,None,35
+Good,Rainy,Night,Industrial Area,Medium,Parade,55
+Poor,Clear,Daytime,Market Area,Low,Construction Work,40
+Very Poor,Clear,Morning Rush,Industrial Area,Medium,None,50
+Fair,Snowy,Morning Rush,Residential,Medium,Parade,40
+Excellent,Snowy,Morning Rush,Market Area,Very High,Sports Event,30
+Fair,Snowy,Daytime,Industrial Area,Medium,Parade,55
+Fair,Foggy,Evening Rush,Hospital Zone,Medium,Sports Event,30
+Excellent,Snowy,Night,School Zone,High,Concert,20
+Very Poor,Windy,Night,Market Area,Low,Concert,35
+Good,Windy,Morning Rush,Market Area,Medium,None,50
+Fair,Clear,Daytime,School Zone,High,Concert,20
+Good,Clear,Night,Industrial Area,High,Construction Work,60
+Very Poor,Clear,Daytime,Industrial Area,High,Parade,40
+Excellent,Windy,Morning Rush,Residential,High,Concert,30
+Excellent,Windy,Evening Rush,Industrial Area,Medium,Concert,45
+Fair,Snowy,Night,Residential,Medium,None,50
+Very Poor,Foggy,Evening Rush,Hospital Zone,High,Parade,20
+Excellent,Rainy,Night,Hospital Zone,High,Concert,20
+Good,Rainy,Night,Residential,Very High,Sports Event,30
+Fair,Foggy,Evening Rush,Market Area,High,None,40
+Good,Snowy,Night,Residential,Medium,Sports Event,40
+Poor,Snowy,Night,Hospital Zone,Medium,Concert,30
+Excellent,Windy,Daytime,Market Area,Low,Sports Event,40
+Excellent,Snowy,Daytime,Highway,Medium,Sports Event,55
+Very Poor,Foggy,Morning Rush,School Zone,Very High,Sports Event,20
+Fair,Windy,Morning Rush,School Zone,Low,None,40
+Excellent,Rainy,Evening Rush,Market Area,Very High,Concert,30
+Very Poor,Windy,Morning Rush,School Zone,Medium,Concert,25
+Poor,Clear,Evening Rush,Market Area,Medium,Sports Event,40
+Excellent,Windy,Daytime,Hospital Zone,High,None,30
+Fair,Windy,Daytime,Hospital Zone,Medium,None,40
+Poor,Foggy,Evening Rush,School Zone,Very High,Concert,20
+Poor,Windy,Daytime,Residential,High,Parade,25
+Good,Foggy,Morning Rush,Hospital Zone,High,Parade,20
+Very Poor,Snowy,Night,Industrial Area,Very High,Construction Work,25
+Good,Foggy,Daytime,Residential,Very High,Construction Work,30
+Poor,Rainy,Evening Rush,School Zone,Medium,None,35
+Good,Windy,Evening Rush,Market Area,Medium,Parade,40
+Fair,Foggy,Daytime,Market Area,Low,Construction Work,40
+Excellent,Rainy,Night,Market Area,Very High,Concert,30
+Good,Clear,Evening Rush,School Zone,Medium,Sports Event,30
+Good,Clear,Daytime,Highway,Low,Concert,70
+Good,Snowy,Evening Rush,Hospital Zone,High,Parade,20
+Fair,Snowy,Night,School Zone,High,Construction Work,20
+Poor,Foggy,Daytime,Residential,Low,None,45
+Good,Rainy,Morning Rush,Hospital Zone,Very High,Concert,20
+Very Poor,Foggy,Daytime,Hospital Zone,Low,None,40
+Very Poor,Clear,Night,Hospital Zone,Medium,Sports Event,30
+Good,Foggy,Daytime,Market Area,Low,Concert,40
+Very Poor,Rainy,Morning Rush,School Zone,Very High,Parade,20
+Very Poor,Snowy,Evening Rush,Industrial Area,Low,Construction Work,25
+Good,Rainy,Evening Rush,Industrial Area,Very High,None,45
+Very Poor,Clear,Morning Rush,Hospital Zone,Medium,Parade,30
+Poor,Clear,Night,Industrial Area,Very High,Construction Work,40
+Fair,Snowy,Daytime,Industrial Area,High,Parade,45
+Very Poor,Windy,Morning Rush,Highway,Very High,Parade,20
+Poor,Snowy,Night,Market Area,High,Concert,25
+Fair,Clear,Night,Industrial Area,Low,Construction Work,70
+Good,Windy,Morning Rush,Industrial Area,High,Parade,35
+Good,Rainy,Night,Hospital Zone,Medium,None,40
+Poor,Foggy,Morning Rush,Residential,High,None,25
+Fair,Clear,Night,Market Area,Low,None,50
+Good,Clear,Morning Rush,School Zone,High,Parade,20
+Very Poor,Clear,Morning Rush,School Zone,High,None,30
+Very Poor,Rainy,Night,Industrial Area,Very High,Parade,25
+Very Poor,Foggy,Daytime,School Zone,Medium,Construction Work,30
+Very Poor,Clear,Morning Rush,Hospital Zone,Medium,Parade,30
+Poor,Clear,Morning Rush,Industrial Area,Medium,Construction Work,40
+Fair,Clear,Evening Rush,Hospital Zone,High,Sports Event,20
+Fair,Foggy,Evening Rush,School Zone,Low,Parade,30
+Poor,Snowy,Evening Rush,Residential,Very High,Construction Work,20
+Poor,Snowy,Daytime,Residential,Low,Sports Event,35
+Very Poor,Foggy,Night,Market Area,Low,Concert,35
+Good,Snowy,Daytime,Highway,Medium,Construction Work,55
+Very Poor,Rainy,Morning Rush,School Zone,Very High,Concert,20
+Poor,Clear,Daytime,Highway,High,Sports Event,40
+Very Poor,Rainy,Night,Industrial Area,Medium,Construction Work,35
+Poor,Foggy,Daytime,Hospital Zone,High,Concert,20
+Very Poor,Windy,Night,Hospital Zone,High,Sports Event,20
+Very Poor,Rainy,Evening Rush,School Zone,High,Parade,20
+Poor,Rainy,Morning Rush,School Zone,High,None,25
+Very Poor,Foggy,Night,Hospital Zone,Very High,Construction Work,20
+Fair,Snowy,Evening Rush,Highway,Very High,Sports Event,35
+Good,Foggy,Morning Rush,Hospital Zone,Very High,None,30
+Good,Rainy,Evening Rush,Hospital Zone,Very High,Sports Event,20
+Poor,Snowy,Morning Rush,School Zone,Low,Concert,25
+Fair,Rainy,Evening Rush,Highway,Low,Construction Work,45
+Very Poor,Foggy,Daytime,Highway,Medium,Concert,35
+Very Poor,Snowy,Night,Market Area,High,None,35
+Very Poor,Foggy,Night,Market Area,High,Construction Work,25
+Good,Foggy,Daytime,School Zone,High,Construction Work,20
+Poor,Snowy,Morning Rush,Industrial Area,Low,None,35
+Very Poor,Windy,Daytime,Hospital Zone,High,Sports Event,20
+Excellent,Foggy,Daytime,Hospital Zone,High,None,30
+Very Poor,Clear,Evening Rush,School Zone,Very High,None,30
+Good,Foggy,Morning Rush,Residential,High,Concert,30
+Fair,Snowy,Night,School Zone,High,Concert,20
+Good,Clear,Morning Rush,Highway,Very High,Parade,50
+Poor,Windy,Night,Residential,Very High,Construction Work,25
+Good,Clear,Morning Rush,Hospital Zone,Very High,Construction Work,20
+Fair,Rainy,Night,Hospital Zone,High,None,30
+Very Poor,Foggy,Evening Rush,Hospital Zone,Medium,Construction Work,25
+Good,Snowy,Night,Highway,Very High,Construction Work,45
+Fair,Snowy,Night,Market Area,Very High,None,40
+Good,Windy,Morning Rush,Hospital Zone,Very High,None,30
+Good,Windy,Morning Rush,Market Area,Low,Sports Event,40
+Good,Rainy,Evening Rush,Highway,Low,Sports Event,45
+Poor,Clear,Morning Rush,Hospital Zone,Medium,None,40
+Poor,Snowy,Night,Highway,Low,Concert,35
+Excellent,Snowy,Night,Market Area,Medium,Parade,40
+Excellent,Windy,Morning Rush,Market Area,Very High,Parade,30
+Good,Rainy,Evening Rush,Market Area,Medium,Construction Work,40
+Fair,Foggy,Evening Rush,School Zone,Very High,Construction Work,20
+Poor,Windy,Night,Market Area,Very High,Construction Work,25
+Very Poor,Rainy,Morning Rush,School Zone,Very High,Construction Work,20
+Fair,Windy,Morning Rush,Hospital Zone,Medium,Sports Event,30
